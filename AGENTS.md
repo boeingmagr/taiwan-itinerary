@@ -82,7 +82,8 @@ Before calling work done, run in order: `lint:check` → `typecheck` → `test` 
 
 ## Status
 
-- **Tickets live in `TICKETS.md`** (build plan, deps, statuses) — read it before starting work.
+- **Tickets live in GitHub Issues** (<https://github.com/boeingmagr/taiwan-itinerary/issues>;
+  `TICKETS.md` is just a pointer) — read the open issues before starting work.
 - T-1…T-5 done; next is T-6. Wired: PrimeVue, Pinia (+ persistedstate), VueUse,
   Vue Router. Not yet wired: Leaflet, vue-draggable-plus.
 - CI runs the verify gate on PRs and `main` (`.github/workflows/ci.yml`).
@@ -98,7 +99,10 @@ Before calling work done, run in order: `lint:check` → `typecheck` → `test` 
 ## Workflow
 
 - Use subagents in parallel whenever tasks are independent.
-- **One ticket = one feature branch** (e.g. `t-2-primevue-design-tokens`); branch before
-  starting a ticket, never work a ticket on the default branch.
+- **Never commit, push, or open a PR on your own** — always ask first and wait for an
+  explicit yes, every time.
+- **One ticket = one fresh branch** (e.g. `t-6-seed-places-data`), created from an
+  up-to-date default branch before starting the ticket; never work a ticket on the
+  default branch.
 - **Before starting a ticket, ask whether to commit the current work** — do not begin a
-  new ticket with uncommitted changes. Never commit or push without an explicit yes.
+  new ticket with uncommitted changes.
